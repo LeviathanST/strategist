@@ -1,0 +1,11 @@
+{
+  "name": "strategist",
+  "version": "1.0.0",
+  "description": "Strategic advisor that transforms vague ideas into concrete execution plans using a 4-stage pipeline (Clarify, Validate, Scope, Execute)",
+  "author": "leviathanst",
+  "instructions": "SKILL.md",
+  "enabled": true,
+  "always": false,
+  "requires_bins": [],
+  "requires_env": []
+}
